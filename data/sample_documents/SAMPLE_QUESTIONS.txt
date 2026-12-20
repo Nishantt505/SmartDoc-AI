@@ -1,0 +1,15 @@
+Sample questions:
+1. What is Python used for?
+2. What is the difference between a list and a dictionary?
+3. What does Pandas provide?
+4. What is supervised learning?
+5. Name four classification evaluation metrics.
+6. What is a large language model?
+7. What is a token?
+8. What is an embedding?
+9. What is retrieval-augmented generation?
+10. Why does RAG use a vector database?
+11. What is cosine similarity?
+12. Why is chunk overlap useful?
+13. What are two limitations of RAG?
+14. What is the capital of France? (Not in the sample documents.)
