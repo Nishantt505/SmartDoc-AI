@@ -161,6 +161,6 @@ Note: The embedding model may need to be downloaded the first time it is used.
 
 **Nishant Singh Kushwah**
 
-B.Tech – Computer Science and Engineering (Data Science)
+B.Tech Graduate | Computer Science and Engineering (Data Science)
 
-GitHub: YOUR_GITHUB_PROFILE_URL
+Developed SmartDoc AI as a hands-on project to explore Generative AI, Retrieval-Augmented Generation (RAG), and document-based question answering using open-source technologies.
